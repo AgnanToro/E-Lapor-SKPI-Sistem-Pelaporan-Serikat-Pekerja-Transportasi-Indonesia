@@ -1,0 +1,524 @@
+/* Custom CSS untuk portofolio modern (non-Tailwind) */
+
+/* 
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/assets/css/index.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" />
+    <title>Portofolio | Agnan Toro</title>
+</head>
+<body>
+    <header>
+      <nav class="custom-navbar">
+        <span class="navbar-brand">Agnan Toro</span>
+        <button class="navbar-toggle" id="navbar-toggle" aria-label="Toggle menu"><i class="ri-menu-line"></i></button>
+        <div class="navbar-links" id="navbar-links">
+          <a class="link" href="/portofolio">Home</a>
+          <a class="link" href="/portofolio#about">About</a>
+          <a class="link" href="/portofolio/skill">Skills & Experience</a>
+        </div>
+        <div class="navbar-links" id="navbar-social">
+          <a class="social-link" href="https://github.com/agnantoro" target="_blank" aria-label="GitHub"><i class="ri-github-line"></i></a>
+          <a class="social-link" href="https://instagram.com/agnantoro" target="_blank" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+          <a class="social-link" href="https://linkedin.com/in/agnantoro" target="_blank" aria-label="LinkedIn"><i class="ri-linkedin-line"></i></a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <?= $this->renderSection('content'); ?>
+    </main>
+    <footer class="footer">
+      <div>
+        <p>&copy; <?= date('Y') ?> Agnan Toro. All rights reserved.</p>
+      </div>
+    </footer>
+    <script>
+      // Responsive navbar toggle
+      const toggle = document.getElementById('navbar-toggle');
+      const links = document.getElementById('navbar-links');
+      toggle.addEventListener('click', function() {
+        links.classList.toggle('active');
+      });
+    </script>
+</body>
+</html>* Hero gradient background
+ */
+
+ /* 
+ <?php $this->extend('layout/portofolio_layout'); ?>
+<?php $this->section('content'); ?>
+<!-- HERO SECTION -->
+<section class="hero-section">
+  <div class="hero-content">
+    <div class="hero-text">
+      <h1 class="hero-title" style="font-size:3rem;line-height:1.1;margin-bottom:1.2rem;">
+        Hi, I'm <span style="color:#60a5fa;">Agnan Toro</span>
+      </h1>
+      <p class="hero-subtitle" style="font-size:1.25rem;margin-bottom:1.5rem;">Mahasiswa S1 Teknik Informatika angkatan 2023</p>
+      <div class="hero-info" style="margin-bottom:1.5rem;display:flex;flex-direction:column;gap:0.7rem;align-items:flex-start;">
+        <span style="display:flex;align-items:center;color:#e0e7ff;font-size:1rem;">
+          <svg width="22" height="22" fill="none" stroke="#e0e7ff" stroke-width="2" viewBox="0 0 24 24" style="margin-right:0.5rem;"><path d="M12 17.75l-6.16 3.24 1.18-6.88-5-4.87 6.91-1L12 2.5l3.09 6.24 6.91 1-5 4.87 1.18 6.88z"/></svg>
+          Aktif di komunitas IT & pengembangan web
+        </span>
+        <span style="display:flex;align-items:center;color:#e0e7ff;font-size:1rem;">
+          <svg width="22" height="22" fill="none" stroke="#e0e7ff" stroke-width="2" viewBox="0 0 24 24" style="margin-right:0.5rem;"><path d="M17.657 16.657L13.414 12.414a4 4 0 10-1.414 1.414l4.243 4.243a1 1 0 001.414-1.414z"/></svg>
+          Semarang, Indonesia
+        </span>
+      </div>
+      <a href="mailto:agnantoro@email.com" class="hero-btn" style="background:#3b82f6;box-shadow:none;">Hubungi Saya</a>
+    </div>
+    <div class="hero-photo" style="border:6px solid #60a5fa;box-shadow:0 8px 32px rgba(30,64,175,0.18);width:260px;height:260px;">
+      <img src="/Foto/agnan.jpg" alt="Profile" style="width:230px;height:230px;border:6px solid #fff;" />
+      <div class="hero-photo-badge" style="top:-20px;right:-20px;width:56px;height:56px;background:#e0e7ff;">
+        <svg width="32" height="32" fill="none" stroke="#2563eb" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<h2 class="section-title">Tentang Saya</h2>
+<div class="section-underline"></div>
+<div class="about-grid">
+  <div class="about-left">
+    <h3>Mahasiswa Informatika & Problem Solver</h3>
+    <p>Saya adalah mahasiswa Teknik Informatika yang antusias dalam pengembangan web, UI/UX, dan cyber security. Saya suka memecahkan masalah, belajar hal baru, dan berkolaborasi dalam tim. Berpengalaman dalam beberapa proyek web dan aktif mengikuti komunitas IT. Saya percaya teknologi dapat membawa perubahan positif bagi masyarakat.</p>
+    <div class="stats-row">
+      <div class="stats-box">
+        <div class="stats-value">10+</div>
+        <div class="stats-label">Proyek Web</div>
+      </div>
+      <div class="stats-box">
+        <div class="stats-value">2+</div>
+        <div class="stats-label">Tahun Pengalaman</div>
+      </div>
+    </div>
+  </div>
+  <div class="about-right">
+    <h4>Fokus & Minat</h4>
+    <div class="focus-list">
+      <div class="focus-item">
+        <div class="focus-icon web"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
+        <div class="focus-content">
+          <h5>Web Development</h5>
+          <p>Membangun aplikasi web responsif & scalable</p>
+        </div>
+      </div>
+      <div class="focus-item">
+        <div class="focus-icon ui"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19.5 2 21l1.5-5L16.5 3.5z"/></svg></div>
+        <div class="focus-content">
+          <h5>UI/UX Design</h5>
+          <p>Mendesain antarmuka yang intuitif & menarik</p>
+        </div>
+      </div>
+      <div class="focus-item">
+        <div class="focus-icon cyber"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
+        <div class="focus-content">
+          <h5>Cyber Security</h5>
+          <p>Tertarik pada keamanan aplikasi & data</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<?php $this->endSection(); ?>
+ */
+.hero-gradient {
+  background: linear-gradient(135deg, #1e40af 0%, #6366f1 100%);
+}
+
+/* Navbar custom jika ingin override Tailwind */
+.custom-navbar {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 4.5rem;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(30,64,175,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2563eb;
+  letter-spacing: 0.5px;
+}
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+}
+.link {
+  color: #18181b;
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.2s;
+  position: relative;
+}
+.link:after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #2563eb;
+  transition: width 0.2s;
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+}
+.link:hover {
+  color: #2563eb;
+}
+.link:hover:after {
+  width: 100%;
+}
+.social-link {
+  color: #52525b;
+  margin-left: 1.2rem;
+  font-size: 1.25rem;
+  transition: color 0.2s;
+}
+.social-link:hover {
+  color: #2563eb;
+}
+
+/* Hamburger menu */
+.navbar-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #2563eb;
+  cursor: pointer;
+}
+@media (max-width: 900px) {
+  .custom-navbar {
+    padding: 0 1rem;
+  }
+  .navbar-links {
+    gap: 1.2rem;
+  }
+}
+@media (max-width: 700px) {
+  .custom-navbar {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 0 0.5rem;
+  }
+  .navbar-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(30,64,175,0.08);
+    position: absolute;
+    left: 0;
+    top: 4.5rem;
+    z-index: 100;
+    padding: 1.5rem 0;
+  }
+  .navbar-links.active {
+    display: flex;
+  }
+  .navbar-toggle {
+    display: block;
+  }
+}
+
+/* Table custom (skills & experience) */
+.custom-table th, .custom-table td {
+  border: 1px solid #e5e7eb;
+  padding: 16px 12px;
+  text-align: left;
+  font-size: 15px;
+}
+.custom-table th {
+  background: #f3f4f6;
+  font-weight: 700;
+}
+.custom-table {
+  border-radius: 10px;
+  overflow: hidden;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Card/statistik di about */
+.stat-card {
+  text-align: center;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  background: #f1f5f9;
+  font-weight: 600;
+}
+
+/* Icon bulat di about/minat */
+.icon-circle {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 1rem;
+}
+
+/* Profile image hero */
+.profile-hero {
+  width: 20rem;
+  height: 20rem;
+  border-radius: 9999px;
+  object-fit: cover;
+  border: 4px solid #ffffff;
+  box-shadow: 0 8px 32px rgba(30,64,175,0.15);
+}
+
+/* Responsive helper */
+@media (max-width: 800px) {
+  .profile-hero {
+    width: 10rem;
+    height: 10rem;
+  }
+  .stat-card {
+    padding: 0.5rem;
+  }
+}
+
+/* HERO SECTION */
+.hero-section {
+  background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+  color: #fff;
+  padding: 4.5rem 0 3.5rem 0;
+  position: relative;
+  text-align: left;
+}
+.hero-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+}
+.hero-text {
+  flex: 1 1 350px;
+}
+.hero-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+.hero-subtitle {
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+  color: #e0e7ff;
+}
+.hero-info {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.hero-info svg {
+  color: #93c5fd;
+  margin-right: 0.5rem;
+}
+.hero-btn {
+  background: #2563eb;
+  color: #fff;
+  padding: 0.75rem 2.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+  box-shadow: 0 2px 8px rgba(30,64,175,0.10);
+  display: inline-block;
+  text-decoration: none;
+}
+.hero-btn:hover {
+  background: #1e40af;
+  transform: scale(1.04);
+  text-decoration: none;
+}
+.hero-photo {
+  position: relative;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 32px rgba(30,64,175,0.18);
+}
+.hero-photo img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #fff;
+}
+.hero-photo-badge {
+  position: absolute;
+  top: -18px;
+  right: -18px;
+  width: 56px;
+  height: 56px;
+  background: #e0e7ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(30,64,175,0.10);
+}
+
+/* SECTION TITLE */
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #18181b;
+  margin: 3rem 0 1.5rem 0;
+  position: relative;
+}
+.section-underline {
+  width: 3.5rem;
+  height: 0.25rem;
+  background: #2563eb;
+  margin: 0.5rem auto 2rem auto;
+  border-radius: 9999px;
+}
+
+/* ABOUT GRID */
+.about-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: flex-start;
+}
+@media (max-width: 900px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+.about-left {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 8px rgba(30,64,175,0.06);
+  padding: 2rem 2rem 1.5rem 2rem;
+}
+.about-left h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #18181b;
+}
+.about-left p {
+  color: #52525b;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+}
+.stats-row {
+  display: flex;
+  gap: 1.5rem;
+}
+.stats-box {
+  flex: 1;
+  background: #f1f5f9;
+  border-radius: 0.75rem;
+  text-align: center;
+  padding: 1.5rem 0.5rem;
+}
+.stats-box .stats-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2563eb;
+}
+.stats-box .stats-label {
+  color: #52525b;
+  font-size: 1rem;
+}
+
+/* ABOUT RIGHT (FOKUS & MINAT) */
+.about-right {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 8px rgba(30,64,175,0.06);
+  padding: 2rem 2rem 1.5rem 2rem;
+}
+.about-right h4 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #18181b;
+}
+.focus-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.focus-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+.focus-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+.focus-icon.web {
+  background: #e0e7ff;
+  color: #2563eb;
+}
+.focus-icon.ui {
+  background: #dcfce7;
+  color: #22c55e;
+}
+.focus-icon.cyber {
+  background: #f3e8ff;
+  color: #a21caf;
+}
+.focus-content h5 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #18181b;
+  margin-bottom: 0.25rem;
+}
+.focus-content p {
+  color: #52525b;
+  font-size: 0.95rem;
+}
+
+/* FOOTER */
+.footer {
+  background: #18181b;
+  color: #fff;
+  text-align: center;
+  padding: 2rem 0 1rem 0;
+  margin-top: 3rem;
+}
+.footer p {
+  color: #a1a1aa;
+  font-size: 1rem;
+}

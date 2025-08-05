@@ -1,0 +1,40 @@
+services:
+  # Web Application
+  web:
+    build: .
+    container_name: elapor-spti-web
+    ports:
+      - "8070:80"
+    volumes:
+      - ./writable:/var/www/html/writable
+      - ./public/uploads:/var/www/html/public/uploads
+    environment:
+      - CI_ENVIRONMENT=development
+      - APP_BASE_URL=http://localhost:8070/
+    depends_on:
+      - db
+    networks:
+      - elapor-network
+
+  # MySQL Database
+  db:
+    image: mysql:8.1
+    container_name: elapor-spti-db
+    environment:
+      - MYSQL_ALLOW_EMPTY_PASSWORD=yes
+      - MYSQL_DATABASE=elapor_spti
+      - MYSQL_USER=appuser
+      - MYSQL_PASSWORD=apppassword
+    ports:
+      - "3320:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+    networks:
+      - elapor-network
+
+volumes:
+  db_data:
+
+networks:
+  elapor-network:
+    driver: bridge

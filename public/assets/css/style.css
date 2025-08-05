@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.banner,
+.navbar {
+  padding: 40px 70px;
+  background-color: #F1F0EC;
+  text-align: center;
+}
+
+.navbar-icon {
+  flex-grow: 1;
+}
+
+.navbar-page {
+  flex-grow: 2;
+}
+
+.navbar-sosmed {
+  flex-grow: 1;
+}
+
+.navbar-page li,
+.navbar-sosmed li {
+  display: inline;
+}
+
+.navbar-page ul {
+  justify-content: center;
+  text-align: center;
+  display: flex;
+}
+
+.navbar-page li {
+  margin: 0 28px;
+}
+
+.navbar-page a {
+  text-decoration: none;
+  color: black;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 1px;
+  font-size: 15px;
+}
+
+.fa-brands {
+  margin-right: 5px;
+}
+
+.banner {
+  line-height: 350%;
+  background-image: url("/assets/image/bg.jpg");
+  width: 100%;
+}
+.name {
+  letter-spacing: 3px;
+  font-size: 50px;
+  font-weight: 1000;
+}
+
+.description {
+  opacity: 0.5;
+  font-size: 15px;
+  line-height: 250%;
+}
+
+.about {
+  background-color: #130E0B;
+  color: #FAFAFA;
+  padding: 70px;
+}
+
+.experience-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+  background: #130E0B;
+  color: #FAFAFA;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.experience-table th, .experience-table td {
+  border: 1px solid #333;
+  padding: 16px 12px;
+  text-align: left;
+  font-size: 15px;
+}
+.experience-table th {
+  background: #181818;
+  font-weight: 700;
+}
+.logo-github {
+  color: #181717;
+}
+.icon-github {
+  color: #181717;
+}
+.icon-linkedin {
+  color: #181717;
+}
+.icon-instagram {
+  color: #181717;
+}
+.icon-facebook {
+  color: #181717;
+}
+.icon-whatsapp {
+  color: #181717;
+}
+.navbar-sosmed a:hover i {
+  filter: brightness(1.2);
+  transform: scale(1.1);
+  transition: 0.2s;
+}
+.navbar-sosmed ul {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  align-items: center;
+}
+.logo-user {
+  color: #181717;
+  vertical-align: middle;
+}
+@media (max-width: 800px) {
+  .experience-table, .experience-table th, .experience-table td {
+    font-size: 13px;
+    padding: 10px 6px;
+  }
+  .about {
+    padding: 30px;
+  }
+  .name {
+    font-size: 32px;
+  }
+}
